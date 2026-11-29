@@ -226,3 +226,20 @@ src/styles/     design tokens + global reset
 Each file in `src/data/` opens with a sourcing rule. Every number in them is
 either a published architectural fact or a cost Graft itself sets; anything that
 cannot honestly be a number is an ordinal instead.
+
+
+<br/>
+
+---
+
+<div align="center">
+
+<br/>
+
+**Built by Wasiq Tanveer**
+
+[Portfolio](https://wasiq-portfolio-delta.vercel.app) · [GitHub](https://github.com/wasiqtanveer) · [LinkedIn](https://www.linkedin.com/in/wasiq-tanveer/)
+
+<br/>
+
+</div>
